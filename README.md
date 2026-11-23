@@ -93,10 +93,14 @@ Full API: [docs/API.md](docs/API.md). Complete script: `examples/led_torch.py`.
 
 ## Licence
 
-MIT, see `LICENSE`. RetroTorch has no licence file of its own; this repository's MIT licence applies to the code extracted here.
+MIT, see `LICENSE`. RetroTorch is MIT as well.
 
 ## Credits and third-party notices
 
 - The Symbian, S60, HWRM and ECam APIs belong to Nokia / Symbian Foundation; the headers are used from the S60 SDKs and are **not** included here.
 - [Python for S60](https://sourceforge.net/projects/pys60/) by Nokia (not included).
 - [GnuPoc](https://www.martin.st/symbian/) by Martin Storsjö and the CodeSourcery GCCE toolchain, via the toolchain repository.
+
+## Part of the RetroArchive ecosystem
+
+Extracted from [RetroTorch](https://github.com/manojanasuri16/RetroTorch). All apps, guides and open-source repos are listed on [RetroArchive](https://manojanasuri16.github.io/RetroArchive/) (see the [Open source page](https://manojanasuri16.github.io/RetroArchive/opensource/)); the build toolchain is [symbian-s60v3-toolchain](https://github.com/manojanasuri16/symbian-s60v3-toolchain).
