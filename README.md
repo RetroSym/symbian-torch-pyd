@@ -103,4 +103,4 @@ MIT, see `LICENSE`. RetroTorch is MIT as well.
 
 ## Part of the RetroArchive ecosystem
 
-Extracted from [RetroTorch](https://github.com/RetroSym/RetroTorch). All apps, guides and open-source repos are listed on [RetroArchive](https://manojanasuri16.github.io/RetroArchive/) (see the [Open source page](https://manojanasuri16.github.io/RetroArchive/opensource/)); the build toolchain is [symbian-s60v3-toolchain](https://github.com/RetroSym/symbian-s60v3-toolchain).
+Extracted from [RetroTorch](https://github.com/RetroSym/RetroTorch). All apps, guides and open-source repos are listed on [RetroArchive](https://retrosym.github.io/RetroArchive/) (see the [Open source page](https://retrosym.github.io/RetroArchive/opensource/)); the build toolchain is [symbian-s60v3-toolchain](https://github.com/RetroSym/symbian-s60v3-toolchain).
