@@ -91,6 +91,10 @@ Full API: [docs/API.md](docs/API.md). Complete script: `examples/led_torch.py`.
 - [symbian-s60v3-toolchain](https://github.com/RetroSym/symbian-s60v3-toolchain): the build toolchain.
 - [localsend-py22](https://github.com/RetroSym/localsend-py22): another reusable component from the same N79 apps.
 
+## Credit
+
+If you build on this, a link back to this repository is appreciated.
+
 ## Licence
 
 MIT, see `LICENSE`. RetroTorch is MIT as well.
