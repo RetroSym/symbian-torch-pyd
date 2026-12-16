@@ -2,7 +2,7 @@
 
 **torchhw**: a native Python for S60 1.4.5 extension module (`.pyd`, Symbian C++) that gives Python control of the hardware PyS60 does not expose: the **camera LED flash as a steady torch**, the **HWRM lights** (display backlight, keypad light, extra light targets, with intensity and hardware blinking) and **ECam** flash modes, viewfinder and video-capture preparation.
 
-It is the native part of [RetroTorch](https://github.com/manojanasuri16/RetroTorch), a torch app for the Nokia N79, extracted so it can be reused in other S60 3rd Edition apps. It is also a compact, real-world example of a PyS60 `.pyd` that talks to asynchronous Symbian services (see "Design" below).
+It is the native part of [RetroTorch](https://github.com/RetroSym/RetroTorch), a torch app for the Nokia N79, extracted so it can be reused in other S60 3rd Edition apps. It is also a compact, real-world example of a PyS60 `.pyd` that talks to asynchronous Symbian services (see "Design" below).
 
 ## Status
 
@@ -33,7 +33,7 @@ tools/check_py22.py checks Python files for Python 2.2 compatibility (for your a
 
 ## Build
 
-1. Set up the toolchain once: [symbian-s60v3-toolchain](https://github.com/manojanasuri16/symbian-s60v3-toolchain) (`setup.sh`). It provides GnuPoc, the CSL GCCE 3.4.3 compiler, the S60 3.2 SDK, the PyS60 1.4.5 SDK plugin and the **FP2 API Plug-In Pack** that contains `ecamadvancedsettings.h`.
+1. Set up the toolchain once: [symbian-s60v3-toolchain](https://github.com/RetroSym/symbian-s60v3-toolchain) (`setup.sh`). It provides GnuPoc, the CSL GCCE 3.4.3 compiler, the S60 3.2 SDK, the PyS60 1.4.5 SDK plugin and the **FP2 API Plug-In Pack** that contains `ecamadvancedsettings.h`.
 2. Build:
 
 ```sh
@@ -87,9 +87,9 @@ Full API: [docs/API.md](docs/API.md). Complete script: `examples/led_torch.py`.
 
 ## Related
 
-- [RetroTorch](https://github.com/manojanasuri16/RetroTorch): the app using this module.
-- [symbian-s60v3-toolchain](https://github.com/manojanasuri16/symbian-s60v3-toolchain): the build toolchain.
-- [localsend-py22](https://github.com/manojanasuri16/localsend-py22): another reusable component from the same N79 apps.
+- [RetroTorch](https://github.com/RetroSym/RetroTorch): the app using this module.
+- [symbian-s60v3-toolchain](https://github.com/RetroSym/symbian-s60v3-toolchain): the build toolchain.
+- [localsend-py22](https://github.com/RetroSym/localsend-py22): another reusable component from the same N79 apps.
 
 ## Licence
 
@@ -103,4 +103,4 @@ MIT, see `LICENSE`. RetroTorch is MIT as well.
 
 ## Part of the RetroArchive ecosystem
 
-Extracted from [RetroTorch](https://github.com/manojanasuri16/RetroTorch). All apps, guides and open-source repos are listed on [RetroArchive](https://manojanasuri16.github.io/RetroArchive/) (see the [Open source page](https://manojanasuri16.github.io/RetroArchive/opensource/)); the build toolchain is [symbian-s60v3-toolchain](https://github.com/manojanasuri16/symbian-s60v3-toolchain).
+Extracted from [RetroTorch](https://github.com/RetroSym/RetroTorch). All apps, guides and open-source repos are listed on [RetroArchive](https://manojanasuri16.github.io/RetroArchive/) (see the [Open source page](https://manojanasuri16.github.io/RetroArchive/opensource/)); the build toolchain is [symbian-s60v3-toolchain](https://github.com/RetroSym/symbian-s60v3-toolchain).
