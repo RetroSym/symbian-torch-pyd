@@ -2,7 +2,7 @@
 
 **torchhw**: a native Python for S60 1.4.5 extension module (`.pyd`, Symbian C++) that gives Python control of the hardware PyS60 does not expose: the **camera LED flash as a steady torch**, the **HWRM lights** (display backlight, keypad light, extra light targets, with intensity and hardware blinking) and **ECam** flash modes, viewfinder and video-capture preparation.
 
-It is the native part of [RetroTorch](https://github.com/RetroSym/RetroTorch), a torch app for the Nokia N79, extracted so it can be reused in other S60 3rd Edition apps. It is also a compact, real-world example of a PyS60 `.pyd` that talks to asynchronous Symbian services (see "Design" below).
+It is the native part of [RetroTorch](https://github.com/RetroSym/RetroTorch), a torch app for Nokia S60v3 phones, extracted so it can be reused in other S60 3rd Edition apps. It is also a compact, real-world example of a PyS60 `.pyd` that talks to asynchronous Symbian services (see "Design" below).
 
 ## Status
 
